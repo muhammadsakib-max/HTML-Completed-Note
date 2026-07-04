@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+  <!-- Head is for metadata & links -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="This is a sample HTML document for testing purposes."
+    />
+    <meta name="keywords" content="HTML, CSS, JavaScript, Web Development" />
+    <meta name="author" content="Your Name" />
+    <title>Document</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <!-- Body is for the main content of the page -->
+  <body>
+    <!-- Header contains the navigation and main heading -->
+    <header>
+      <!-- Navigation -->
+      <nav>
+        <!-- Unordered List -->
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+      <!-- Main Heading -->
+      <h1>This is Heading</h1>
+      <h2>This is Heading</h2>
+      <h3>This is Heading</h3>
+      <h4>This is Heading</h4>
+      <h5>This is Heading</h5>
+      <h6>This is Heading</h6>
+    </header>
+    <!-- Main Content Area -->
+    <main>
+      <!-- Article Content -->
+      <article>
+        One of the most important aspects of web development is creating a
+        visually appealing and user-friendly interface. This involves using
+        HTML, CSS, and JavaScript to design and implement various elements on a
+        webpage. By utilizing these technologies effectively, developers can
+        enhance the overall user experience and ensure that the website is
+        accessible and functional across different devices and browsers.
+      </article>
+      <!-- Sidebar Content -->
+      <aside>
+        <ol>
+          <li>First step</li>
+          <li>Second step</li>
+          <li>Third step</li>
+          <li>Fourth step</li>
+        </ol>
+        Description List
+        <dl>
+          <dt>HTML</dt>
+          <dd>Hypertext Markup Language</dd>
+          <dt>CSS</dt>
+          <dd>Cascading Style Sheets</dd>
+          <dt>JS</dt>
+          <dd>JavaScript</dd>
+        </dl>
+      </aside>
+      <!-- Section Content -->
+      <section>
+        <p>
+          Once upon a time, there was a <strong>beautiful princess</strong> who
+          lived in a grand castle. she had everything she could ever want, but
+          she longed for adventure and excitement.
+          <em
+            >One day, a brave knight arrived at the castle and offered to take
+            her on a journey to explore the world beyond the castle walls.</em
+          >
+          The princess eagerly accepted, and together they embarked on a
+          thrilling adventure filled with danger, magic, and romance.
+          <u>Along the way</u> , they encountered fierce dragons, treacherous
+          mountains, and enchanted forests, but their courage and determination
+          never wavered. In the end, they returned to the castle as heroes,
+          having discovered the true meaning of <mark>bravery and love</mark> .
+        </p>
+      </section>
+      <!-- Math & Science Formulas -->
+      <section>
+        <h3>Math & Science formulas + Others show using HTML</h3>
+        <h2>(a + b) <sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup></h2>
+        <h2>Area of Circle = πr<sup>2</sup></h2>
+        <h2>Water = H<sub>2</sub>O</h2>
+        <h2><code>console.log("Hello, World!");</code></h2>
+      </section>
+      <hr />
+      <!-- Employee Table -->
+      <section>
+        <table>
+          <!-- Table Caption -->
+          <caption>
+            Employee Information
+          </caption>
+          <!-- Column Group -->
+          <colgroup>
+            <col />
+            <col />
+            <col />
+            <col />
+            <col />
+          </colgroup>
+          <!-- Table Header -->
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Department</th>
+              <th>Salary</th>
+            </tr>
+          </thead>
+          <!-- Table Body -->
+          <tbody>
+            <tr>
+              <td>101</td>
+              <td>John Doe</td>
+              <td>john@example.com</td>
+              <td>Web Development</td>
+              <td>$2,500</td>
+            </tr>
+
+            <tr>
+              <td>102</td>
+              <td>Jane Smith</td>
+              <td>jane@example.com</td>
+              <td>UI/UX Design</td>
+              <td>$2,200</td>
+            </tr>
+
+            <tr>
+              <td colspan="5">Annual Bonus Announced for All Employees</td>
+            </tr>
+
+            <tr>
+              <td rowspan="2">103</td>
+              <td>Mike Johnson</td>
+              <td>mike@example.com</td>
+              <td rowspan="2">Marketing</td>
+              <td>$2,100</td>
+            </tr>
+
+            <tr>
+              <td>Emily Davis</td>
+              <td>emily@example.com</td>
+              <td>$2,300</td>
+            </tr>
+          </tbody>
+          <!-- Table Footer -->
+          <tfoot>
+            <tr>
+              <th colspan="4">Total Employees</th>
+              <th>4</th>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+      <hr />
+      <!-- Contact Form -->
+      <section>
+        <form action="/submit" method="post">
+          <fieldset>
+            <legend>HTML Master Form</legend>
+
+            <!-- Text -->
+            <label for="fullname">Full Name</label><br />
+            <input
+              type="text"
+              id="fullname"
+              name="fullname"
+              placeholder="Enter your full name"
+              required
+            /><br /><br />
+
+            <!-- Email -->
+            <label for="email">Email</label><br />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="example@email.com"
+              required
+            /><br /><br />
+
+            <!-- Password -->
+            <label for="password">Password</label><br />
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="********"
+            /><br /><br />
+
+            <!-- Search -->
+            <label for="search">Search</label><br />
+            <input
+              type="search"
+              id="search"
+              name="search"
+              placeholder="Search..."
+            /><br /><br />
+
+            <!-- Phone -->
+            <label for="phone">Phone</label><br />
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+8801XXXXXXXXX"
+            /><br /><br />
+
+            <!-- URL -->
+            <label for="website">Website</label><br />
+            <input
+              type="url"
+              id="website"
+              name="website"
+              placeholder="https://example.com"
+            /><br /><br />
+
+            <!-- Number -->
+            <label for="age">Age</label><br />
+            <input
+              type="number"
+              id="age"
+              name="age"
+              min="1"
+              max="100"
+            /><br /><br />
+
+            <!-- Range -->
+            <label for="experience">Experience</label><br />
+            <input
+              type="range"
+              id="experience"
+              name="experience"
+              min="0"
+              max="10"
+            /><br /><br />
+
+            <!-- Date -->
+            <label for="date">Date</label><br />
+            <input type="date" id="date" name="date" /><br /><br />
+
+            <!-- Time -->
+            <label for="time">Time</label><br />
+            <input type="time" id="time" name="time" /><br /><br />
+
+            <!-- Datetime -->
+            <label for="datetime">Date & Time</label><br />
+            <input
+              type="datetime-local"
+              id="datetime"
+              name="datetime"
+            /><br /><br />
+
+            <!-- Month -->
+            <label for="month">Month</label><br />
+            <input type="month" id="month" name="month" /><br /><br />
+
+            <!-- Week -->
+            <label for="week">Week</label><br />
+            <input type="week" id="week" name="week" /><br /><br />
+
+            <!-- Color -->
+            <label for="color">Favorite Color</label><br />
+            <input type="color" id="color" name="color" /><br /><br />
+
+            <!-- File -->
+            <label for="file">Upload File</label><br />
+            <input type="file" id="file" name="file" /><br /><br />
+
+            <!-- Hidden -->
+            <input type="hidden" name="user_id" value="12345" />
+
+            <!-- Radio -->
+            <p>Gender</p>
+
+            <input type="radio" id="male" name="gender" value="male" />
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female" />
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="other" />
+            <label for="other">Other</label>
+
+            <br /><br />
+
+            <!-- Checkbox -->
+            <p>Skills</p>
+
+            <input type="checkbox" id="html" name="skills" value="HTML" />
+            <label for="html">HTML</label>
+
+            <input type="checkbox" id="css" name="skills" value="CSS" />
+            <label for="css">CSS</label>
+
+            <input type="checkbox" id="js" name="skills" value="JavaScript" />
+            <label for="js">JavaScript</label>
+
+            <br /><br />
+
+            <!-- Select -->
+            <label for="country">Country</label><br />
+
+            <select id="country" name="country">
+              <option value="">Select Country</option>
+              <option>Bangladesh</option>
+              <option>India</option>
+              <option>Pakistan</option>
+              <option>Nepal</option>
+            </select>
+
+            <br /><br />
+
+            <!-- Datalist -->
+            <label for="browser">Browser</label><br />
+
+            <input list="browsers" id="browser" />
+
+            <datalist id="browsers">
+              <option value="Chrome"></option>
+              <option value="Firefox"></option>
+              <option value="Edge"></option>
+              <option value="Safari"></option>
+            </datalist>
+
+            <br /><br />
+
+            <!-- Textarea -->
+            <label for="message">Message</label><br />
+
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              cols="40"
+              placeholder="Write your message..."
+            ></textarea>
+
+            <br /><br />
+
+            <!-- Progress -->
+            <label>Profile Completion</label><br />
+            <progress value="80" max="100"></progress>
+
+            <br /><br />
+
+            <!-- Meter -->
+            <label>Storage Used</label><br />
+            <meter value="0.7">70%</meter>
+
+            <br /><br />
+
+            <!-- Buttons -->
+            <input type="submit" value="Submit" />
+
+            <input type="reset" value="Reset" />
+
+            <button type="button">Normal Button</button>
+          </fieldset>
+        </form>
+      </section>
+      <hr />
+      <section>
+        <h2>Media Section</h2>
+        <video width="320" height="240" controls>
+          <source src="movie.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <audio controls>
+          <source src="audio.mp3" type="audio/mpeg" />
+          Your browser does not support the audio element.
+        </audio>
+        <img src="image.jpg" alt="Sample Image" width="600px" />
+        <iframe
+          src="https://www.example.com"
+          width="600"
+          height="400"
+          title="Example Iframe"
+        ></iframe>
+      </section>
+      <hr />
+      <section>
+        <details>
+          <summary>More Information</summary>
+          <p>
+            This is additional information that can be expanded or collapsed.
+          </p>
+        </details>
+      </section>
+      <hr />
+      <section>
+        <blockquote>
+          "The only limit to our realization of tomorrow is our doubts of
+          today." - Franklin D. Roosevelt
+        </blockquote>
+      </section>
+    </main>
+    <hr />
+    <footer>
+      <address>
+        <pre>
+123 Main Street
+City, State 12345</pre
+        >
+      </address>
+      <p>&copy; 2024 My Website</p>
+    </footer>
+  </body>
+</html>
